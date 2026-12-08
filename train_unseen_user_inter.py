@@ -614,7 +614,7 @@ def train_one_env_cross_user_inter_experiment(
     input_ablation='range_angle',
     diff_mode='default',
     fusion_mode='concat',
-    experiment_name='DiffNet_D0F1',
+    experiment_name='DiffNet',
     device=None,
     excel_file=None,
     user_detail_excel_file=None,
@@ -844,7 +844,7 @@ def build_argument_parser():
     )
     parser.add_argument(
         '--lambda-frame', '--lambda_frame',
-        dest='lambda_frame', type=float, default=1.0,
+        dest='lambda_frame', type=float, default=0.3,
     )
     parser.add_argument(
         '--lambda-dom', '--lambda_dom',

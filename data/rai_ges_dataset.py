@@ -5,7 +5,7 @@ from data.data_splitter import DataSpliter, data_type_map, data_normalization, g
     mask_denoise_da, diff_ges_da
 from utils import *
 
-rai_root = '/dataset/wyd/rai'
+rai_root = '/homeb/dataset/rai'
 
 time_range_angle_root = '/root/autodl-tmp/dataset/rai_ges/tf_data'
 
@@ -27,13 +27,13 @@ time_scale_range = (0.6, 1.4)
 time_trans_range = np.arange(-10, 11)
 
 rai_data_path_map = {
-    data_type_map['RANGE_ANGLE_IMAGE']:'/dataset/wyd/rai',
+    data_type_map['RANGE_ANGLE_IMAGE']:'/homeb/dataset/rai',
     data_type_map['TIME_RANGE_ANGLE_IMAGE']: '/root/autodl-tmp/dataset/rai_ges/spec_time',
     data_type_map['COMPLEX_RANGE_DOPPLER']: '/root/autodl-tmp/dataset/rai_ges/rdi_complex',
     data_type_map['SINGLE_RANGE_DOPPLER']: '/root/autodl-tmp/dataset/rai_ges/rdi',
     data_type_map['CROPPED_RANGE_DOPPLER_IMAGER']: '/root/autodl-tmp/dataset/rai_ges/rdi',
     data_type_map['TIME_RANGE_DOPPLER_IMAGE']: '/root/autodl-tmp/dataset/rai_ges/spec_time',
-    data_type_map['CROPPED_RANGE_ANGLE_IMAGER']: '/dataset/wyd/rai',
+    data_type_map['CROPPED_RANGE_ANGLE_IMAGER']: '/homeb/dataset/rai',
     data_type_map['TIME_RANGE_DOPPLER_ANGLE_IMAGE']: '/root/autodl-tmp/dataset/spect_time/spec_time',
 }
 

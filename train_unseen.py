@@ -947,9 +947,9 @@ def run_cross_domain_ablation_suite():
     )
     ablation_model_type = 0
     use_domain_adv = True
-    lambda_frame = 0.0
-    lambda_dom = 0.0
-    lambda_nce = 1.0
+    lambda_frame = 0.3
+    lambda_dom = 1.0
+    lambda_nce = 1.0 #未使用
     all_envs = allowed_envs
     test_env_groups = [
         [6, 7, 8],
@@ -984,7 +984,7 @@ def run_cross_domain_ablation_suite():
             input_ablation='range_angle',
             diff_mode='default',
             fusion_mode='concat',
-            experiment_name='D0F0_unseen_linear'
+            experiment_name='unseen_linear'
         )
 
 ## 0825模型, linear
